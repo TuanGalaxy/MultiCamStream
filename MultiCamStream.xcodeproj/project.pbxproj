@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		AB73B29E2E8A44E80082BE6F /* VideoPreviewUIView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB73B29A2E8A44E80082BE6F /* VideoPreviewUIView.swift */; };
+		AB73B29F2E8A44E80082BE6F /* MultiCamStreamApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB73B28E2E8A44E80082BE6F /* MultiCamStreamApp.swift */; };
+		AB73B2A12E8A44E80082BE6F /* RemoteVideoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB73B2982E8A44E80082BE6F /* RemoteVideoView.swift */; };
+		AB73B2A32E8A44E80082BE6F /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB73B2942E8A44E80082BE6F /* CameraPreviewView.swift */; };
+		AB73B2A42E8A44E80082BE6F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB73B2952E8A44E80082BE6F /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		AB42A4452E6EE814005F82E0 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,14 +35,31 @@
 		AB42A4372E6EE813005F82E0 /* MultiCamStream.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MultiCamStream.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AB42A4442E6EE814005F82E0 /* MultiCamStreamTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MultiCamStreamTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		AB42A44E2E6EE814005F82E0 /* MultiCamStreamUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MultiCamStreamUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB73B28E2E8A44E80082BE6F /* MultiCamStreamApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultiCamStreamApp.swift; sourceTree = "<group>"; };
+		AB73B2942E8A44E80082BE6F /* CameraPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreviewView.swift; sourceTree = "<group>"; };
+		AB73B2952E8A44E80082BE6F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AB73B2982E8A44E80082BE6F /* RemoteVideoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteVideoView.swift; sourceTree = "<group>"; };
+		AB73B29A2E8A44E80082BE6F /* VideoPreviewUIView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoPreviewUIView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		AB42A4392E6EE813005F82E0 /* MultiCamStream */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = MultiCamStream;
-			sourceTree = "<group>";
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		ABB3BA322E8A6CFA00809A24 /* Exceptions for "Utilities" folder in "MultiCamStream" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = AB42A4362E6EE813005F82E0 /* MultiCamStream */;
 		};
+		ABB3BA332E8A6CFA00809A24 /* Exceptions for "Utilities" folder in "MultiCamStreamTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = AB42A4432E6EE814005F82E0 /* MultiCamStreamTests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
 		AB42A4472E6EE814005F82E0 /* MultiCamStreamTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = MultiCamStreamTests;
@@ -43,6 +68,20 @@
 		AB42A4512E6EE814005F82E0 /* MultiCamStreamUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = MultiCamStreamUITests;
+			sourceTree = "<group>";
+		};
+		AB73B2A62E8A451F0082BE6F /* Managers */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		AB73B2A72E8A45400082BE6F /* Utilities */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				ABB3BA322E8A6CFA00809A24 /* Exceptions for "Utilities" folder in "MultiCamStream" target */,
+				ABB3BA332E8A6CFA00809A24 /* Exceptions for "Utilities" folder in "MultiCamStreamTests" target */,
+			);
+			path = Utilities;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,7 +114,7 @@
 		AB42A42E2E6EE813005F82E0 = {
 			isa = PBXGroup;
 			children = (
-				AB42A4392E6EE813005F82E0 /* MultiCamStream */,
+				AB73B29B2E8A44E80082BE6F /* MultiCamStream */,
 				AB42A4472E6EE814005F82E0 /* MultiCamStreamTests */,
 				AB42A4512E6EE814005F82E0 /* MultiCamStreamUITests */,
 				AB42A4382E6EE813005F82E0 /* Products */,
@@ -90,6 +129,44 @@
 				AB42A44E2E6EE814005F82E0 /* MultiCamStreamUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		AB73B28F2E8A44E80082BE6F /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				AB73B28E2E8A44E80082BE6F /* MultiCamStreamApp.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		AB73B2902E8A44E80082BE6F /* UIkit Components */ = {
+			isa = PBXGroup;
+			children = (
+				AB73B29A2E8A44E80082BE6F /* VideoPreviewUIView.swift */,
+			);
+			path = "UIkit Components";
+			sourceTree = "<group>";
+		};
+		AB73B2912E8A44E80082BE6F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AB73B2982E8A44E80082BE6F /* RemoteVideoView.swift */,
+				AB73B2942E8A44E80082BE6F /* CameraPreviewView.swift */,
+				AB73B2952E8A44E80082BE6F /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AB73B29B2E8A44E80082BE6F /* MultiCamStream */ = {
+			isa = PBXGroup;
+			children = (
+				AB73B28F2E8A44E80082BE6F /* Application */,
+				AB73B2A62E8A451F0082BE6F /* Managers */,
+				AB73B2912E8A44E80082BE6F /* Views */,
+				AB73B2902E8A44E80082BE6F /* UIkit Components */,
+				AB73B2A72E8A45400082BE6F /* Utilities */,
+			);
+			path = MultiCamStream;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -108,7 +185,8 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				AB42A4392E6EE813005F82E0 /* MultiCamStream */,
+				AB73B2A62E8A451F0082BE6F /* Managers */,
+				AB73B2A72E8A45400082BE6F /* Utilities */,
 			);
 			name = MultiCamStream;
 			packageProductDependencies = (
@@ -236,6 +314,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AB73B29E2E8A44E80082BE6F /* VideoPreviewUIView.swift in Sources */,
+				AB73B29F2E8A44E80082BE6F /* MultiCamStreamApp.swift in Sources */,
+				AB73B2A12E8A44E80082BE6F /* RemoteVideoView.swift in Sources */,
+				AB73B2A32E8A44E80082BE6F /* CameraPreviewView.swift in Sources */,
+				AB73B2A42E8A44E80082BE6F /* ContentView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -395,8 +478,13 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 998272463K;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = /Users/tuannguyen/Documents/Live/MultiCamStream/MultiCamStream/Utilities/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Ứng dụng cần truy cập camera để ghi hình và truyền tới máy chủ trong buổi livestream";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Ứng dụng cần truy cập mạng nội bộ để tìm và kết nối các thiết bị khác, phục vụ cho việc livestream nhiều góc quay";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Ứng dụng cần truy cập micro để thu âm thanh cho buổi livestream.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -422,8 +510,13 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 998272463K;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = /Users/tuannguyen/Documents/Live/MultiCamStream/MultiCamStream/Utilities/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Ứng dụng cần truy cập camera để ghi hình và truyền tới máy chủ trong buổi livestream";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Ứng dụng cần truy cập mạng nội bộ để tìm và kết nối các thiết bị khác, phục vụ cho việc livestream nhiều góc quay";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Ứng dụng cần truy cập micro để thu âm thanh cho buổi livestream.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
